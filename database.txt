@@ -1,0 +1,6 @@
+CREATE TABLE phone_numbers (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    phone_number VARCHAR(20),
+    hash VARCHAR(64),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
